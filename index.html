@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Determinante</title>
+    <link rel="stylesheet" href="matriz.css">
+</head>
+
+<body>
+
+    <div class="matriz">
+        <h1>Coloque os elementos da matriz.</h1>
+        <div class="border">
+            <li class="linha">
+                <input class="inp" type="text" id="a11" required>
+                <input class="inp" type="text" id="a12" required>
+                <input class="inp" type="text" id="a13" required>
+                <input class="inp" type="text" id="a14" required>
+            </li>
+            <li class="linha">
+                <input class="inp" type="text" id="a21" required>
+                <input class="inp" type="text" id="a22" required>
+                <input class="inp" type="text" id="a23" required>
+                <input class="inp" type="text" id="a24" required>
+            </li>
+            <li class="linha">
+                <input class="inp" type="text" id="a31" required>
+                <input class="inp" type="text" id="a32" required>
+                <input class="inp" type="text" id="a33" required>
+                <input class="inp" type="text" id="a34" required>
+            </li>
+            <li class="linha">
+                <input class="inp" type="text" id="a41" required>
+                <input class="inp" type="text" id="a42" required>
+                <input class="inp" type="text" id="a43" required>
+                <input class="inp" type="text" id="a44" required>
+            </li>
+        </div>
+
+        <button onclick="det()" id="botao" class="botao">Determinante</button>
+        <input type="text" id="painel" disabled>
+    </div>
+    <script src="matriz.js"></script>
+</body>
+
+</html>
